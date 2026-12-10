@@ -18,5 +18,8 @@
 
 ### 🔗 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/khushi-jaiswal](https://www.linkedin.com/in/khushi-jaiswal)
+- **LinkedIn:** [linkedin.com/in/khushi-jaiswal](https://www.linkedin.com/in/khushi-jaiswal-ba0022341)
+- **LeetCode:** [leetcode.com/u/khushi_dev_2027](https://leetcode.com/u/khushi_dev_2027/)
+- **GeeksforGeeks:** [geeksforgeeks.org/profile/khushimkrc](https://www.geeksforgeeks.org/profile/khushimkrc)
 - **DSA Repository:** [btech-cse-dsa-cpp](https://github.com/khushi-jaiswal-2027/btech-cse-dsa-cpp)
+
